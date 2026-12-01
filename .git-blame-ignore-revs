@@ -1,0 +1,5 @@
+# Commits that only move or reformat code. GitHub skips them in blame; locally run
+# git config blame.ignoreRevsFile .git-blame-ignore-revs
+
+# style: arrange class members in the convention order
+06c539c2fe4aed88f99d6af0e127a51d6d6f49b3
