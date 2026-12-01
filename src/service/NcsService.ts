@@ -15,10 +15,6 @@ const SCOPE = 'NcsService'
 
 export default class NcsService extends GenericBiosignalService implements NcsDataService {
 
-    get worker () {
-        return this._worker
-    }
-
     constructor (recording: NcsResource, worker: Worker) {
         super(recording, worker)
         // The listener slot is synchronous while the handler is not, so the rejection has to be
@@ -28,6 +24,10 @@ export default class NcsService extends GenericBiosignalService implements NcsDa
                 Log.error(`Handling a worker message failed.`, SCOPE, asError(e))
             })
         })
+    }
+
+    get worker () {
+        return this._worker
     }
 
     /**
