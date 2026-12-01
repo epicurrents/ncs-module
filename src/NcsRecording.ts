@@ -56,7 +56,7 @@ export default class NcsRecording extends GenericBiosignalResource implements Nc
      * finding rather than an absence.
      * @param template - The serialized resource, of which every field is optional.
      */
-    static readonly fromSerialized = (template: Partial<NcsResource>) => {
+    static fromSerialized (template: Partial<NcsResource>) {
         const resource = new NcsRecording(template.name || 'NCS Recording')
         if (template.id) {
             // Override the generated id with the template id.
